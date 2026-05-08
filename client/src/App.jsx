@@ -4,6 +4,7 @@ import Login from "./components/Login";
 import Register from "./components/Register";
 import Dashboard from "./components/Dashboard";
 import Navbar from "./components/Navbar";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const [page, setPage] = useState("login");
@@ -74,6 +75,7 @@ function App() {
           Copyright © 2026 CV Insight, Inc. All rights reserved.
         </div>
       )}
+      <Analytics />
     </div>
   );
 }
